@@ -22,8 +22,6 @@ Here are some ideas to get you started:
 
 👯 I'm looking to collaborate on **open-source projects**, especially in AI-powered applications, web platforms, and developer tools.
 
-📫 **How to reach me:** [Mail](mailto:your.email@example.com) or connect with me on [LinkedIn](https://linkedin.com/in/yourprofile).
-
 ⚡ I enjoy exploring new technologies and building real-world projects that solve meaningful problems.
 
 ---
@@ -56,12 +54,3 @@ Here are some ideas to get you started:
 
 ---
 
-## 📊 GitHub Stats
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical)
-
----
-
-💡 *Always learning, always building!*
